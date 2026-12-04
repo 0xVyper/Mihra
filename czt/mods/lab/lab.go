@@ -40,7 +40,7 @@ func init() {
 	})
 	mod.Register(mod.Command{
 		Name:  "ebpf",
-		Usage: "lab: eBPF getdents64 tracepoint with bpf_probe_write_user, server root: /ebpf start [pid] | stop | status",
+		Usage: "lab: eBPF getdents64 rootkit hiding a pid via bpf_probe_write_user, server root: /ebpf start [pid] | stop | status",
 		Run:   scenario("bpf"),
 	})
 	mod.Register(mod.Command{
