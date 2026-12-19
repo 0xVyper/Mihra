@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250">
+  <defs>
+    <pattern id="g" width="25" height="25" patternUnits="userSpaceOnUse">
+      <path d="M25 0H0V25" fill="none" stroke="#1d1d21" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" x2="1">
+      <stop offset="0" stop-color="#050506" stop-opacity="0"/>
+      <stop offset=".55" stop-color="#050506" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#050506" stop-opacity=".95"/>
+    </linearGradient>
+    <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff1f3d" stop-opacity="0"/>
+      <stop offset="1" stop-color="#ff1f3d" stop-opacity=".18"/>
+    </linearGradient>
+    <clipPath id="c"><rect x="1" y="1" width="998" height="248"/></clipPath>
+    <style>
+      .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+      .t{font-family:ui-sans-serif,'Segoe UI',Helvetica,Arial,sans-serif;font-weight:800;letter-spacing:5px}
+      .g1{animation:g1 6s infinite steps(1)}
+      .g2{animation:g2 6s infinite steps(1)}
+      @keyframes g1{0%,92%,100%{transform:translate(0,0);opacity:0}93%{transform:translate(-4px,1px);opacity:.9}95%{transform:translate(3px,-1px);opacity:.9}97%{opacity:0}}
+      @keyframes g2{0%,92%,100%{transform:translate(0,0);opacity:0}93%{transform:translate(4px,-2px);opacity:.7}96%{transform:translate(-2px,1px);opacity:.7}98%{opacity:0}}
+      .led{animation:b 1.6s infinite}
+      @keyframes b{0%,60%{opacity:1}61%,100%{opacity:.15}}
+      .sc{animation:s 5s linear infinite}
+      @keyframes s{from{transform:translateY(-60px)}to{transform:translateY(260px)}}
+      .cur{animation:b 1s infinite}
+    </style>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="1000" height="250" fill="#050506"/>
+    <rect width="1000" height="250" fill="url(#g)"/>
+    <rect width="1000" height="250" fill="url(#fade)"/>
+    <rect class="sc" x="0" y="0" width="1000" height="60" fill="url(#scan)"/>
+  </g>
+  <rect x=".5" y=".5" width="999" height="249" fill="none" stroke="#1d1d21"/>
+  <!-- corner brackets -->
+  <g stroke="#ff1f3d" stroke-width="2" fill="none">
+    <path d="M14 34V14H34"/><path d="M966 14H986V34"/><path d="M14 216V236H34"/><path d="M986 216V236H966"/>
+  </g>
+  <!-- top bar -->
+  <text x="46" y="44" class="m" font-size="12" fill="#7b7a80" letter-spacing="2">// ZERO-TRUST CHANNEL  <tspan fill="#ff1f3d">ゼロトラスト</tspan></text>
+  <circle class="led" cx="884" cy="40" r="4" fill="#ff1f3d"/>
+  <text x="896" y="44" class="m" font-size="12" fill="#7b7a80" letter-spacing="2">ALLOWLISTED</text>
+  <!-- title -->
+  <g class="t" font-size="74">
+    <text class="g1" x="46" y="132" fill="#2aa5ff">MIHRA</text>
+    <text class="g2" x="46" y="132" fill="#ff1f3d">MIHRA</text>
+    <text x="46" y="132" fill="#e9e6e2">MI<tspan fill="#ff1f3d">H</tspan>RA</text>
+  </g>
+  <rect x="48" y="150" width="64" height="3" fill="#ff1f3d"/>
+  <text x="46" y="184" class="m" font-size="15" fill="#e9e6e2" letter-spacing="1">authenticated channel <tspan fill="#ff1f3d">·</tspan> process-hiding audit <tspan fill="#ff1f3d">·</tspan> detection lab</text>
+  <text x="46" y="214" class="m" font-size="13" fill="#7b7a80">$ a channel that inspects a compromised host must not itself be subvertible<tspan class="cur" fill="#ff1f3d">█</tspan></text>
+  <!-- right block -->
+  <g class="m" font-size="12" fill="#7b7a80" letter-spacing="1" text-anchor="end">
+    <text x="954" y="120">BINARY <tspan fill="#e9e6e2">czt</tspan></text>
+    <text x="954" y="142">KEYS <tspan fill="#e9e6e2">Ed25519</tspan></text>
+    <text x="954" y="164">CGO <tspan fill="#ff1f3d">disabled</tspan></text>
+  </g>
+</svg>

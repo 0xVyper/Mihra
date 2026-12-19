@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="104" viewBox="0 0 1000 104">
+  <style>
+    .n{font-family:ui-sans-serif,'Segoe UI',Helvetica,Arial,sans-serif;font-weight:800;font-size:34px;fill:#ff1f3d}
+    .l{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:10.5px;letter-spacing:2.2px;fill:#7b7a80}
+  </style>
+  <rect x=".5" y=".5" width="999" height="103" fill="#1d1d21" stroke="#1d1d21"/>
+  <g fill="#060608">
+    <rect x="1" y="1" width="248" height="102"/><rect x="251" y="1" width="248" height="102"/>
+    <rect x="501" y="1" width="248" height="102"/><rect x="751" y="1" width="248" height="102"/>
+  </g>
+  <text x="24" y="54" class="n">6</text><text x="24" y="80" class="l">HIDING CHECK AREAS</text>
+  <text x="274" y="54" class="n">3</text><text x="274" y="80" class="l">LAB SCENARIOS TO CATCH</text>
+  <text x="524" y="54" class="n">0</text><text x="524" y="80" class="l">LIBC · STATIC CGO=0</text>
+  <text x="774" y="54" class="n">1</text><text x="774" y="80" class="l">BINARY, THREE MODES</text>
+</svg>
